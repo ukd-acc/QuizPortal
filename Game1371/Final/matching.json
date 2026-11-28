@@ -1,0 +1,67 @@
+{
+  "type": "matching",
+  "title": "Matching (1 point each, 10 total)",
+  "instructions": "Select the correct term for each description from the dropdown. Some terms are not used.",
+  "points_per_question": 1,
+  "prompts": [
+    {
+      "question": "The Unity method that runs once every frame.",
+      "answer": "Update"
+    },
+    {
+      "question": "The Unity method that runs one time when the script begins, a good place to set starting values.",
+      "answer": "Start"
+    },
+    {
+      "question": "Holds many values of the same type under one name, like every item in the player's inventory.",
+      "answer": "array"
+    },
+    {
+      "question": "A saved, reusable GameObject \"template\" that you can make copies of.",
+      "answer": "prefab"
+    },
+    {
+      "question": "Creates a copy of a prefab while the game is running (also called spawning).",
+      "answer": "Instantiate"
+    },
+    {
+      "question": "The Unity window where you see and edit the selected GameObject's components and public variables.",
+      "answer": "Inspector"
+    },
+    {
+      "question": "The Unity window that holds all of your project's assets, such as scripts, prefabs and materials.",
+      "answer": "Project window"
+    },
+    {
+      "question": "A variable inside a method's parentheses that passes information into the method.",
+      "answer": "parameter"
+    },
+    {
+      "question": "The keyword that sends a value back out of a method to the code that called it.",
+      "answer": "return"
+    },
+    {
+      "question": "The component that hands a GameObject to Unity's physics engine so gravity and forces move it.",
+      "answer": "Rigidbody"
+    }
+  ],
+  "word_bank": [
+    { "text": "Update" },
+    { "text": "Start" },
+    { "text": "array" },
+    { "text": "prefab" },
+    { "text": "Instantiate" },
+    { "text": "Inspector" },
+    { "text": "Project window" },
+    { "text": "parameter" },
+    { "text": "return" },
+    { "text": "Rigidbody" },
+    { "text": "Destroy" },
+    { "text": "Hierarchy" },
+    { "text": "Console" },
+    { "text": "Collider" },
+    { "text": "Transform" },
+    { "text": "void" },
+    { "text": "class" }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "type": "code_blocks_fitb",
+  "title": "Predict the Output (2 points each, 30 total)",
+  "instructions": "Read each code block and type exactly what it prints to the Console.",
+  "points_per_question": 2,
+  "questions": [
+    {
+      "prompt": "What does this code print?",
+      "code": "int score = 0;\nfor (int i = 1; i <= 4; i++)\n{\n    if (i % 2 == 0)\n    {\n        score += i * 2;\n    }\n    else\n    {\n        score += i;\n    }\n}\nDebug.Log(score);",
+      "answer": "16"
+    },
+    {
+      "prompt": "What does this code print?",
+      "code": "bool hasKey = true;\nint health = 40;\nif (hasKey && health > 0)\n{\n    Debug.Log(\"A\");\n}\nelse\n{\n    Debug.Log(\"B\");\n}",
+      "answer": "A"
+    },
+    {
+      "prompt": "What does this code print?",
+      "code": "string[] rooms = { \"Entrance Hall\", \"Guard Room\", \"Flooded Passage\", \"Vault\" };\nDebug.Log(rooms[2]);",
+      "answer": "Flooded Passage"
+    },
+    {
+      "prompt": "What does this code print?",
+      "code": "int gold = 25;\ngold += 10;\ngold -= 5;\nDebug.Log(gold);",
+      "answer": "30"
+    },
+    {
+      "prompt": "What does this code print?",
+      "code": "int goblinHealth = 30;\nint fullHits = goblinHealth / 8;\nint leftover = goblinHealth % 8;\nDebug.Log(fullHits + \" hits, \" + leftover + \" left\");",
+      "answer": "3 hits, 6 left"
+    },
+    {
+      "prompt": "What does this code print?",
+      "code": "int health = 100;\nwhile (health > 60)\n{\n    health -= 15;\n}\nDebug.Log(health);",
+      "answer": "55"
+    },
+    {
+      "prompt": "What does this code print?",
+      "code": "int leverPulls = 0;\ndo\n{\n    leverPulls++;\n} while (leverPulls < 0);\nDebug.Log(leverPulls);",
+      "answer": "1"
+    },
+    {
+      "prompt": "What does this code print?",
+      "code": "int[] goldPiles = { 5, 12, 3 };\nint total = 0;\nforeach (int pile in goldPiles)\n{\n    total += pile;\n}\nDebug.Log(total);",
+      "answer": "20"
+    },
+    {
+      "prompt": "This MonoBehaviour script declares the following overload. What does it print?",
+      "code": "void Start()\n{\n    Heal(15);\n}\n\nvoid Heal()\n{\n    Debug.Log(\"Heal 5\");\n}\n\nvoid Heal(int amount)\n{\n    Debug.Log(\"Heal \" + amount);\n}",
+      "answer": "Heal 15"
+    },
+    {
+      "prompt": "The object has no parent and no rotation. What does this code print?",
+      "code": "transform.position = new Vector3(1, 0, 0);\nfor (int i = 0; i < 3; i++)\n{\n    transform.Translate(2, 0, 0);\n}\nDebug.Log(transform.position.x);",
+      "answer": [
+        "7",
+        "7.0"
+      ]
+    },
+    {
+      "prompt": "What does this code print?",
+      "code": "int treasureSpawned = 0;\nwhile (treasureSpawned < 5)\n{\n    Instantiate(goldPrefab);\n    treasureSpawned++;\n}\nDebug.Log(\"Treasure spawned: \" + treasureSpawned);",
+      "answer": "Treasure spawned: 5"
+    },
+    {
+      "prompt": "A projectile has a Rigidbody and a non-trigger Sphere Collider. It collides with an Enemy GameObject that has a Box Collider and the Enemy tag. The Enemy GameObject also has this Enemy script with a public TakeDamage method. What does this code print?",
+      "code": "public class Enemy : MonoBehaviour\n{\n    public void TakeDamage(int damage)\n    {\n        Debug.Log(\"A\");\n    }\n}\n\n// On the projectile:\nvoid OnCollisionEnter(Collision collision)\n{\n    if (collision.gameObject.CompareTag(\"Enemy\"))\n    {\n        Enemy enemy = collision.gameObject.GetComponent<Enemy>();\n        if (enemy != null)\n        {\n            enemy.TakeDamage(10);\n        }\n        else\n        {\n            Debug.Log(\"B\");\n        }\n    }\n    else\n    {\n        Debug.Log(\"C\");\n    }\n}",
+      "answer": "A"
+    },
+    {
+      "prompt": "A projectile has a Rigidbody and a non-trigger Sphere Collider. It collides with an Enemy GameObject that has a Box Collider and the Enemy tag, but the Enemy GameObject does NOT have the Enemy script attached. What does this code print?",
+      "code": "public class Enemy : MonoBehaviour\n{\n    public void TakeDamage(int damage)\n    {\n        Debug.Log(\"A\");\n    }\n}\n\n// On the projectile:\nvoid OnCollisionEnter(Collision collision)\n{\n    if (collision.gameObject.CompareTag(\"Enemy\"))\n    {\n        Enemy enemy = collision.gameObject.GetComponent<Enemy>();\n        if (enemy != null)\n        {\n            enemy.TakeDamage(10);\n        }\n        else\n        {\n            Debug.Log(\"B\");\n        }\n    }\n    else\n    {\n        Debug.Log(\"C\");\n    }\n}",
+      "answer": "B"
+    },
+    {
+      "prompt": "A projectile has a Rigidbody and a non-trigger Sphere Collider. It collides with an Enemy GameObject that has a Box Collider and NO tag. What does this code print?",
+      "code": "void OnCollisionEnter(Collision collision)\n{\n    if (collision.gameObject.CompareTag(\"Enemy\"))\n    {\n        Debug.Log(\"A\");\n    }\n    else\n    {\n        Debug.Log(\"B\");\n    }\n}",
+      "answer": "B"
+    },
+    {
+      "prompt": "An object has a Box Collider with Is Trigger checked and no Rigidbody. A Player GameObject has a Capsule Collider, a dynamic Rigidbody, and the Player tag. The Player enters the trigger. What does this code print?",
+      "code": "void OnTriggerEnter(Collider other)\n{\n    if (other.CompareTag(\"Player\"))\n    {\n        Debug.Log(\"A\");\n    }\n    else\n    {\n        Debug.Log(\"B\");\n    }\n}",
+      "answer": "A"
+    }
+  ]
+}

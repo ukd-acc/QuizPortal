@@ -1,0 +1,52 @@
+{
+  "type": "fill_in_the_blank",
+  "title": "Fill in the Blank (2 points per blank, 10 total)",
+  "instructions": "Type the correct answer in each blank. Do NOT use periods to end your answers.",
+  "points_per_question": 2,
+  "questions": [
+    {
+      "prompt": "Every C# statement ends with a ___ to tell the computer the statement is finished.",
+      "answers": [
+        [
+          "semicolon",
+          ";",
+          "semi-colon",
+          "semi colon"
+        ]
+      ]
+    },
+    {
+      "prompt": "Fast, temporary working memory that holds a running game and is wiped when the power goes off is called ___.",
+      "answers": [
+        [
+          "RAM",
+          "Random Access Memory"
+        ]
+      ]
+    },
+    {
+      "prompt": "The program that translates your C# source code toward machine code is called a ___.",
+      "answers": [
+        [
+          "compiler"
+        ]
+      ]
+    },
+    {
+      "prompt": "Every GameObject has a ___ component, which stores its position, rotation and scale.",
+      "answers": [
+        [
+          "Transform"
+        ]
+      ]
+    },
+    {
+      "prompt": "A single-line comment in C# starts with the two characters ___.",
+      "answers": [
+        [
+          "//"
+        ]
+      ]
+    }
+  ]
+}

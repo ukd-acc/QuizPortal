@@ -1,0 +1,48 @@
+{
+  "type": "true_false",
+  "title": "True or False (1 point each, 10 total)",
+  "instructions": "Select True or False for each statement.",
+  "points_per_question": 1,
+  "questions": [
+    {
+      "question": "A variable name cannot start with a number, so 2ndRoom is not a valid variable name.",
+      "answer": true
+    },
+    {
+      "question": "C# does not care about missing semicolons or curly braces as long as every word is spelled correctly.",
+      "answer": false
+    },
+    {
+      "question": "A public variable shows up in the Inspector and can be used by other scripts.",
+      "answer": true
+    },
+    {
+      "question": "To change a GameObject's position from a script, you must stop the game first.",
+      "answer": false
+    },
+    {
+      "question": "A method with the return type void sends a value back to the code that called it.",
+      "answer": false
+    },
+    {
+      "question": "A do-while loop checks its condition before running its body for the first time, so it can run zero times.",
+      "answer": false
+    },
+    {
+      "question": "Editing a prefab asset updates every copy of that prefab in your scenes, unless a copy overrides that setting.",
+      "answer": true
+    },
+    {
+      "question": "Every object made from the same class shares one copy of its fields, so changing one goblin's health changes every goblin's health.",
+      "answer": false
+    },
+    {
+      "question": "Multiplying movement by Time.deltaTime makes an object move at the same speed no matter the frame rate.",
+      "answer": true
+    },
+    {
+      "question": "A Collider with Is Trigger checked lets other objects pass through it, and OnTriggerEnter still runs when they do.",
+      "answer": true
+    }
+  ]
+}

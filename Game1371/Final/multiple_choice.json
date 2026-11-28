@@ -1,0 +1,58 @@
+{
+  "type": "multiple_choice",
+  "title": "Multiple Choice (1 point each, 5 total)",
+  "instructions": "Select the best answer for each question.",
+  "points_per_question": 1,
+  "prompts": [
+    {
+      "question": "You want the goblin's health set to 30 one time, when the game begins. Which method should that code go in?",
+      "answers": [
+        "Start",
+        "Update",
+        "FixedUpdate",
+        "OnTriggerEnter"
+      ],
+      "correct_answer": "Start"
+    },
+    {
+      "question": "What does marking a field public (for example, public int health = 100;) do?",
+      "answers": [
+        "Lets other scripts use it and shows it in the Inspector",
+        "Makes the value impossible to change",
+        "Makes the variable exist only inside one method",
+        "Saves the value to the hard drive when the game closes"
+      ],
+      "correct_answer": "Lets other scripts use it and shows it in the Inspector"
+    },
+    {
+      "question": "A cube with a Rigidbody and a Box Collider floats above a floor that has a collider. What happens when you press Play?",
+      "answers": [
+        "It falls because of gravity and lands on the floor",
+        "It stays in the air until a script moves it",
+        "It falls through the floor forever",
+        "Unity shows an error because cubes cannot have a Rigidbody"
+      ],
+      "correct_answer": "It falls because of gravity and lands on the floor"
+    },
+    {
+      "question": "Where should code that applies physics forces, like rb.AddForce(...), usually go?",
+      "answers": [
+        "FixedUpdate",
+        "Start",
+        "Update",
+        "Inside a comment"
+      ],
+      "correct_answer": "FixedUpdate"
+    },
+    {
+      "question": "Which pair of methods is a valid overload?",
+      "answers": [
+        "void Heal() and void Heal(int amount)",
+        "void Heal(int a) and void Heal(int amount)",
+        "void Heal(int a) and int Heal(int a)",
+        "void Heal() and void Heal()"
+      ],
+      "correct_answer": "void Heal() and void Heal(int amount)"
+    }
+  ]
+}

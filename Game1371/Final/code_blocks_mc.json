@@ -1,0 +1,68 @@
+{
+  "type": "code_blocks_mc",
+  "title": "Spot the Error (2 points each, 10 total)",
+  "instructions": "Read each code snippet and select which kind of error (if any) it would produce.",
+  "points_per_question": 2,
+  "prompts": [
+    {
+      "question": "What kind of error (if any) does this snippet have?",
+      "code": "Debug.Log(\"Welcome to the Sunless Keep);",
+      "answers": [
+        "No error",
+        "Syntax error (breaks the language's rules, so the code won't compile)",
+        "Type error (the wrong type of data is used)",
+        "Logic error (the code runs, but does the wrong thing)",
+        "Runtime error (the code compiles, but throws an error while the game is running)"
+      ],
+      "correct_answer": "Syntax error (breaks the language's rules, so the code won't compile)"
+    },
+    {
+      "question": "What kind of error (if any) does this snippet have?",
+      "code": "int gold = \"50\";",
+      "answers": [
+        "No error",
+        "Syntax error (breaks the language's rules, so the code won't compile)",
+        "Type error (the wrong type of data is used)",
+        "Logic error (the code runs, but does the wrong thing)",
+        "Runtime error (the code compiles, but throws an error while the game is running)"
+      ],
+      "correct_answer": "Type error (the wrong type of data is used)"
+    },
+    {
+      "question": "This code is supposed to spawn exactly 3 gold pieces, but 4 appear. What kind of error is this?",
+      "code": "for (int i = 0; i <= 3; i++)\n{\n    Instantiate(goldPrefab);\n}",
+      "answers": [
+        "No error",
+        "Syntax error (breaks the language's rules, so the code won't compile)",
+        "Type error (the wrong type of data is used)",
+        "Logic error (the code runs, but does the wrong thing)",
+        "Runtime error (the code compiles, but throws an error while the game is running)"
+      ],
+      "correct_answer": "Logic error (the code runs, but does the wrong thing)"
+    },
+    {
+      "question": "The GameObject this script is on has NO Rigidbody component. What kind of error (if any) happens when Start runs?",
+      "code": "void Start()\n{\n    Rigidbody rb = GetComponent<Rigidbody>();\n    rb.AddForce(Vector3.up * 5f);\n}",
+      "answers": [
+        "No error",
+        "Syntax error (breaks the language's rules, so the code won't compile)",
+        "Type error (the wrong type of data is used)",
+        "Logic error (the code runs, but does the wrong thing)",
+        "Runtime error (the code compiles, but throws an error while the game is running)"
+      ],
+      "correct_answer": "Runtime error (the code compiles, but throws an error while the game is running)"
+    },
+    {
+      "question": "A private keyPrefab field has been assigned through the Inspector. What kind of error (if any) does this snippet have?",
+      "code": "[SerializeField] private GameObject keyPrefab;\n\nvoid Start()\n{\n    Instantiate(keyPrefab, transform.position, Quaternion.identity);\n}",
+      "answers": [
+        "No error",
+        "Syntax error (breaks the language's rules, so the code won't compile)",
+        "Type error (the wrong type of data is used)",
+        "Logic error (the code runs, but does the wrong thing)",
+        "Runtime error (the code compiles, but throws an error while the game is running)"
+      ],
+      "correct_answer": "No error"
+    }
+  ]
+}
