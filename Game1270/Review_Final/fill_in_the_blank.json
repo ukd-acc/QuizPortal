@@ -1,0 +1,226 @@
+{
+  "type": "fill_in_the_blank",
+  "title": "Fill in the Blank (1 point per blank, 21 total)",
+  "instructions": "Type the correct answer(s) in the blank(s). Do NOT use periods to end your answers. Answers are only things we've discussed in class.",
+  "points_per_question": 1,
+  "questions": [
+    {
+      "prompt": "The first commercial video game, made by Nolan Bushnell and Ted Dabney in 1971, was called ___.",
+      "answers": [
+        [
+          "computer space",
+          "computerspace"
+        ]
+      ]
+    },
+    {
+      "prompt": "___ was the first game designed to be played on a general-purpose computer.",
+      "answers": [
+        [
+          "spacewar",
+          "spacewar!",
+          "space war"
+        ]
+      ]
+    },
+    {
+      "prompt": "In 1986, the ___ revived the video game industry after the crash.",
+      "answers": [
+        [
+          "nintendo entertainment system",
+          "nintendoentertainmentsystem",
+          "nes",
+          "famicom"
+        ]
+      ]
+    },
+    {
+      "prompt": "The 9th generation of consoles used ___ to make loading times much faster.",
+      "answers": [
+        [
+          "ssd",
+          "ssds",
+          "solid state drive",
+          "solid state drives",
+          "solid-state drives",
+          "solid-state drive"
+        ]
+      ]
+    },
+    {
+      "prompt": "In MDA, ___ refers to the overall mood or experience intended by the designer.",
+      "answers": [
+        [
+          "aesthetics",
+          "aesthetic"
+        ]
+      ]
+    },
+    {
+      "prompt": "The ___ state, also known as 'the zone', is complete absorption in what one is doing.",
+      "answers": [
+        [
+          "flow"
+        ]
+      ]
+    },
+    {
+      "prompt": "Breaking the player out of the game with typos, bad voice acting, or out-of-place elements ruins ___.",
+      "answers": [
+        [
+          "immersion"
+        ]
+      ]
+    },
+    {
+      "prompt": "A ___ feedback loop is a stabilizing system where outputs minimize inputs.",
+      "answers": [
+        [
+          "negative"
+        ]
+      ]
+    },
+    {
+      "prompt": "4X strategy games stand for explore, expand, exploit, and ___.",
+      "answers": [
+        [
+          "exterminate"
+        ]
+      ]
+    },
+    {
+      "prompt": "The most important skill in game development is ___.",
+      "answers": [
+        [
+          "communication",
+          "comms",
+          "communicate",
+          "communicating",
+          "talking"
+        ]
+      ]
+    },
+    {
+      "prompt": "The ___ triangle says that time, cost, and scope/quality cannot all be changed without affecting each other.",
+      "answers": [
+        [
+          "iron",
+          "fe"
+        ]
+      ]
+    },
+    {
+      "prompt": "A ___ is a parallel line of development within a repository.",
+      "answers": [
+        [
+          "branch"
+        ]
+      ]
+    },
+    {
+      "prompt": "The source control solution used most in the game industry is ___.",
+      "answers": [
+        [
+          "perforce",
+          "p4v",
+          "p4",
+          "helix core"
+        ]
+      ]
+    },
+    {
+      "prompt": "In Unity, the ___ function runs every frame.",
+      "answers": [
+        [
+          "update",
+          "update()"
+        ]
+      ]
+    },
+    {
+      "prompt": "If a game uses a real building or celebrity likeness, it must obtain a ___ from the owner.",
+      "answers": [
+        [
+          "license",
+          "licensing",
+          "licence"
+        ]
+      ]
+    },
+    {
+      "prompt": "A publisher pays a developer an ___ against royalties to fund development.",
+      "answers": [
+        [
+          "advance",
+          "advances"
+        ]
+      ]
+    },
+    {
+      "prompt": "___ is the actual cost of the physical materials in a retail game box.",
+      "answers": [
+        [
+          "cogs",
+          "cost of goods",
+          "costofgoods"
+        ]
+      ]
+    },
+    {
+      "prompt": "A marketing campaign that uses real-world clues and mystery, like I Love Bees for Halo 2, is called an ___.",
+      "answers": [
+        [
+          "alternate reality game",
+          "arg",
+          "alternatereality game",
+          "alternate-reality game"
+        ]
+      ]
+    },
+    {
+      "prompt": "Console exclusives are primarily made because of incentives from the ___.",
+      "answers": [
+        [
+          "console manufacturer",
+          "platform holder",
+          "console maker",
+          "platform owner",
+          "manufacturer"
+        ]
+      ]
+    },
+    {
+      "prompt": "Name two ethical issues in video games: ___ and ___.",
+      "answers": [
+        [
+          "violence",
+          "addiction",
+          "gambling",
+          "virtual property",
+          "intellectual property",
+          "bullying",
+          "trolling",
+          "false advertising",
+          "diversity",
+          "representation",
+          "marketing practices",
+          "ecological concerns"
+        ],
+        [
+          "violence",
+          "addiction",
+          "gambling",
+          "virtual property",
+          "intellectual property",
+          "bullying",
+          "trolling",
+          "false advertising",
+          "diversity",
+          "representation",
+          "marketing practices",
+          "ecological concerns"
+        ]
+      ]
+    }
+  ]
+}

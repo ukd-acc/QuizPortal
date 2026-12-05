@@ -1,0 +1,263 @@
+{
+  "type": "matching",
+  "title": "Matching (1 point each, 25 total)",
+  "instructions": "Select the correct response from the dropdown (be sure to scroll all the way down and read CAREFULLY).",
+  "points_per_question": 1,
+  "prompts": [
+    {
+      "question": "Who invented the first home video game system, the Magnavox Odyssey?",
+      "answer": "Ralph Baer"
+    },
+    {
+      "question": "Who pioneered the video game cartridge, letting one console play many games?",
+      "answer": "Jerry Lawson"
+    },
+    {
+      "question": "Arguably the first woman professional game developer, who designed River Raid?",
+      "answer": "Carol Shaw"
+    },
+    {
+      "question": "Who created The Landlord's Game in 1903 to show the harms of land monopolies?",
+      "answer": "Elizabeth Magie"
+    },
+    {
+      "question": "Who co-created Dungeons & Dragons with Dave Arneson in 1973?",
+      "answer": "Gary Gygax"
+    },
+    {
+      "question": "What game was considered the PC's non-shooter killer app in the 5th generation and sold CD-ROM drives?",
+      "answer": "Myst"
+    },
+    {
+      "question": "What 1993 shareware game popularized the first-person shooter?",
+      "answer": "Doom"
+    },
+    {
+      "question": "What was the Sega Genesis' killer app?",
+      "answer": "Sonic the Hedgehog"
+    },
+    {
+      "question": "What was the original Xbox's killer app?",
+      "answer": "Halo"
+    },
+    {
+      "question": "What 2009 game is considered the first Soulslike?",
+      "answer": "Demon's Souls"
+    },
+    {
+      "question": "Warcraft 3 mod that popularized the MOBA genre?",
+      "answer": "Defense of the Ancients (DotA)"
+    },
+    {
+      "question": "Interactive proof of concept with as many game systems working together as possible, though not feature complete?",
+      "answer": "Vertical Slice"
+    },
+    {
+      "question": "Document created in pre-production describing how the game's functionality will be implemented (tools, technology, code structure)?",
+      "answer": "TDD"
+    },
+    {
+      "question": "A roadmap of tasks, dependencies, schedule, budget, and milestones for building the game?",
+      "answer": "Project Plan"
+    },
+    {
+      "question": "The final build of the game sent off for manufacturing and distribution?",
+      "answer": "Gold Master"
+    },
+    {
+      "question": "An imposed ban on adding new assets to the game to reduce bugs?",
+      "answer": "Content Lock"
+    },
+    {
+      "question": "Testing process run by the platform holder before a game can ship on a console?",
+      "answer": "Certification"
+    },
+    {
+      "question": "A game company that owns its studio and also publishes its own games (e.g. Supergiant with Hades)?",
+      "answer": "Independent Developer/Publisher"
+    },
+    {
+      "question": "A game owned by the platform holder that makes games for that platform (e.g. Naughty Dog for Sony)?",
+      "answer": "First-Party Developers"
+    },
+    {
+      "question": "The amount of product a retailer agrees to buy from the publisher?",
+      "answer": "Sell-in"
+    },
+    {
+      "question": "Unique identifier for each distinct version of a product on store shelves?",
+      "answer": "SKU"
+    },
+    {
+      "question": "Organization formed by the industry in 1994 to rate game content and help parents make informed choices?",
+      "answer": "ESRB"
+    },
+    {
+      "question": "Git command that creates a local copy of a remote repository, usually only once?",
+      "answer": "Clone"
+    },
+    {
+      "question": "Git command that uploads your local commits to the remote repository?",
+      "answer": "Push"
+    },
+    {
+      "question": "Indicator of poor design where a technically impressive game is shown off but not actually played for fun?",
+      "answer": "Becoming a Technology Demo"
+    }
+  ],
+  "word_bank": [
+    {
+      "text": "Alpha"
+    },
+    {
+      "text": "Art Bible"
+    },
+    {
+      "text": "Becoming a Technology Demo"
+    },
+    {
+      "text": "Beta"
+    },
+    {
+      "text": "Carol Shaw"
+    },
+    {
+      "text": "Certification"
+    },
+    {
+      "text": "Charles Darrow"
+    },
+    {
+      "text": "Clone"
+    },
+    {
+      "text": "Code Lock"
+    },
+    {
+      "text": "COGs"
+    },
+    {
+      "text": "Commit"
+    },
+    {
+      "text": "Content Lock"
+    },
+    {
+      "text": "Dark Souls"
+    },
+    {
+      "text": "Defense of the Ancients (DotA)"
+    },
+    {
+      "text": "Degenerate Strategy"
+    },
+    {
+      "text": "Demon's Souls"
+    },
+    {
+      "text": "Doom"
+    },
+    {
+      "text": "Elizabeth Magie"
+    },
+    {
+      "text": "ESA"
+    },
+    {
+      "text": "ESRB"
+    },
+    {
+      "text": "Fetch"
+    },
+    {
+      "text": "First-Party Developers"
+    },
+    {
+      "text": "Gary Gygax"
+    },
+    {
+      "text": "GDD"
+    },
+    {
+      "text": "Gold Master"
+    },
+    {
+      "text": "Halo"
+    },
+    {
+      "text": "IGDA"
+    },
+    {
+      "text": "Independent Developer/Publisher"
+    },
+    {
+      "text": "Jerry Lawson"
+    },
+    {
+      "text": "League of Legends"
+    },
+    {
+      "text": "MSRP"
+    },
+    {
+      "text": "Myst"
+    },
+    {
+      "text": "Nolan Bushnell"
+    },
+    {
+      "text": "Project Plan"
+    },
+    {
+      "text": "Prototype"
+    },
+    {
+      "text": "Pull"
+    },
+    {
+      "text": "Push"
+    },
+    {
+      "text": "Quake"
+    },
+    {
+      "text": "Ralph Baer"
+    },
+    {
+      "text": "Roberta Williams"
+    },
+    {
+      "text": "Save Scumming"
+    },
+    {
+      "text": "Sell-in"
+    },
+    {
+      "text": "Sell-through"
+    },
+    {
+      "text": "Shigeru Miyamoto"
+    },
+    {
+      "text": "SKU"
+    },
+    {
+      "text": "Sonic the Hedgehog"
+    },
+    {
+      "text": "Super Mario Bros."
+    },
+    {
+      "text": "TDD"
+    },
+    {
+      "text": "Third-Party Developers"
+    },
+    {
+      "text": "Vertical Slice"
+    },
+    {
+      "text": "Wolfenstein 3D"
+    }
+  ]
+}

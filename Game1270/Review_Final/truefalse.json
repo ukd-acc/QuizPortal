@@ -1,0 +1,148 @@
+{
+  "type": "true_false",
+  "title": "True or False (1 point each, 35 total)",
+  "instructions": "Select True or False for each statement (read CAREFULLY).",
+  "points_per_question": 1,
+  "questions": [
+    {
+      "question": "The first electronic games were demonstrations made in labs, not for arcades.",
+      "answer": true
+    },
+    {
+      "question": "8-bit refers to the amount of data read or written to memory at once, not the framerate.",
+      "answer": true
+    },
+    {
+      "question": "The NES was one of the main causes of the 1983 video game crash.",
+      "answer": false
+    },
+    {
+      "question": "Nintendo started as a company that made Hanafuda playing cards.",
+      "answer": true
+    },
+    {
+      "question": "The ESRB was created by the US government to regulate video games.",
+      "answer": false
+    },
+    {
+      "question": "The most technically powerful console in a generation usually sells the most units.",
+      "answer": false
+    },
+    {
+      "question": "Consoles are often sold at a small profit or even a loss, with money made back on software.",
+      "answer": true
+    },
+    {
+      "question": "Video game genres usually describe how the player interacts with the game rather than its story content.",
+      "answer": true
+    },
+    {
+      "question": "Ludology emphasizes the importance of narrative and story in games.",
+      "answer": false
+    },
+    {
+      "question": "Player empathy is the designer's ability to anticipate what the player is thinking and will try to do next.",
+      "answer": true
+    },
+    {
+      "question": "Making a game more realistic will always make it more fun.",
+      "answer": false
+    },
+    {
+      "question": "In a positive feedback loop, outputs amplify inputs, creating a runaway system.",
+      "answer": true
+    },
+    {
+      "question": "Emergent gameplay means each problem in the game has exactly one solution designed by the developers.",
+      "answer": false
+    },
+    {
+      "question": "A game should give players immediate, medium-range, and long-term goals.",
+      "answer": true
+    },
+    {
+      "question": "If most players choose the same character or strategy every time, it can be a sign of game imbalance.",
+      "answer": true
+    },
+    {
+      "question": "Save scumming can indicate that a part of a game is too difficult or frustrating.",
+      "answer": true
+    },
+    {
+      "question": "Prototypes must always be built in the same engine as the final game.",
+      "answer": false
+    },
+    {
+      "question": "Content refers to game systems like inventory menus, save/load, and dialogue trees.",
+      "answer": false
+    },
+    {
+      "question": "A Game Design Document should be a living document that evolves during development.",
+      "answer": true
+    },
+    {
+      "question": "A Game Design Document usually contains the development schedule.",
+      "answer": false
+    },
+    {
+      "question": "After beta, the team should keep adding new content until release.",
+      "answer": false
+    },
+    {
+      "question": "Code lock is a ban on modifying the game's code except to fix showstopper bugs.",
+      "answer": true
+    },
+    {
+      "question": "Delays in development can lead to reduced bonuses or layoffs because the money must come from somewhere.",
+      "answer": true
+    },
+    {
+      "question": "The Board of Directors advises the CEO.",
+      "answer": true
+    },
+    {
+      "question": "A Technical Artist's responsibilities can include creating shaders and doing rigging work for animators.",
+      "answer": true
+    },
+    {
+      "question": "Job titles in the game industry are standardized across all companies.",
+      "answer": false
+    },
+    {
+      "question": "A third-party developer develops for platforms it does not own.",
+      "answer": true
+    },
+    {
+      "question": "Git requires a constant connection to a server to make commits.",
+      "answer": false
+    },
+    {
+      "question": "A commit is initially added to your local repository.",
+      "answer": true
+    },
+    {
+      "question": "A transform tells you an object's position, rotation, and scale.",
+      "answer": true
+    },
+    {
+      "question": "Developers always retain the rights to the intellectual property they create.",
+      "answer": false
+    },
+    {
+      "question": "Digital games are generally more profitable than physical games.",
+      "answer": true
+    },
+    {
+      "question": "An NDA is used to keep company proprietary information from being disclosed.",
+      "answer": true
+    },
+    {
+      "question": "Morals come from an external perspective like community and culture, while ethics come from personal beliefs.",
+      "answer": false
+    },
+    {
+      "question": "A late game is only late until it's released, but a bad game is bad forever.",
+      "answer": true
+    }
+  ]
+}

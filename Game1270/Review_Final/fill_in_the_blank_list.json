@@ -1,0 +1,508 @@
+{
+  "type": "fill_in_the_blank_list",
+  "title": "Fill in the List (1 point per blank)",
+  "instructions": "Type the correct answer(s) in the blank(s).",
+  "points_per_question": 1,
+  "questions": [
+    {
+      "prompt": "Name the four types of interface (input) modalities for games ___ ___ ___ ___",
+      "answers": [
+        [
+          "inertial"
+        ],
+        [
+          "touch"
+        ],
+        [
+          "audio"
+        ],
+        [
+          "video"
+        ]
+      ]
+    },
+    {
+      "prompt": "What are the fundamental attributes of games according to Chris Crawford? ___ ___ ___ ___",
+      "answers": [
+        [
+          "representation"
+        ],
+        [
+          "interaction"
+        ],
+        [
+          "conflict"
+        ],
+        [
+          "safety"
+        ]
+      ]
+    },
+    {
+      "prompt": "What are Bartle's Player Types? ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "killers",
+          "killer"
+        ],
+        [
+          "achievers",
+          "achiever"
+        ],
+        [
+          "explorers",
+          "explorer"
+        ],
+        [
+          "socializers",
+          "socializer"
+        ]
+      ]
+    },
+    {
+      "prompt": "List Quantic Foundry's Motivation Clusters: ___ ___ ___ ___ ___ ___",
+      "answers": [
+        [
+          "action"
+        ],
+        [
+          "mastery"
+        ],
+        [
+          "social"
+        ],
+        [
+          "creativity"
+        ],
+        [
+          "immersion"
+        ],
+        [
+          "achievement"
+        ]
+      ]
+    },
+    {
+      "prompt": "List 6 of Quantic Foundry's Gamer Motivations: ___ ___ ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "destruction"
+        ],
+        [
+          "excitement"
+        ],
+        [
+          "competition"
+        ],
+        [
+          "community"
+        ],
+        [
+          "challenge"
+        ],
+        [
+          "strategy"
+        ],
+        [
+          "completion"
+        ],
+        [
+          "power"
+        ],
+        [
+          "fantasy"
+        ],
+        [
+          "story"
+        ],
+        [
+          "design"
+        ],
+        [
+          "discovery"
+        ]
+      ]
+    },
+    {
+      "prompt": "List 5 of Quantic Foundry's Gamer Types: ___ ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "acrobat"
+        ],
+        [
+          "gardener"
+        ],
+        [
+          "slayer"
+        ],
+        [
+          "skirmisher"
+        ],
+        [
+          "gladiator"
+        ],
+        [
+          "ninja"
+        ],
+        [
+          "bounty hunter"
+        ],
+        [
+          "architect"
+        ],
+        [
+          "bard"
+        ]
+      ]
+    },
+    {
+      "prompt": "What are the three parts of the MDA framework? ___ ___ ___",
+      "answer_groups": [
+        [
+          "mechanics",
+          "mechanic"
+        ],
+        [
+          "dynamics",
+          "dynamic"
+        ],
+        [
+          "aesthetics",
+          "aesthetic"
+        ]
+      ]
+    },
+    {
+      "prompt": "Name 6 of the eight types of fun: ___ ___ ___ ___ ___ ___",
+      "answers": [
+        [
+          "sensation"
+        ],
+        [
+          "fantasy"
+        ],
+        [
+          "narrative"
+        ],
+        [
+          "challenge"
+        ],
+        [
+          "fellowship"
+        ],
+        [
+          "discovery"
+        ],
+        [
+          "expression"
+        ],
+        [
+          "submission"
+        ],
+        [
+          "competition"
+        ]
+      ]
+    },
+    {
+      "prompt": "List 4 indicators of poor game design: ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "save scumming",
+          "savescumming"
+        ],
+        [
+          "degenerate strategies",
+          "degenerate strategy"
+        ],
+        [
+          "optimal strategies",
+          "optimal strategy"
+        ],
+        [
+          "control reconfiguration",
+          "reconfigure controls",
+          "players reconfigure controls"
+        ],
+        [
+          "camera reconfiguration",
+          "reconfigure camera",
+          "players reconfigure camera"
+        ],
+        [
+          "vulnerability-invincibility cycle",
+          "vulnerability invincibility cycle"
+        ],
+        [
+          "technology demo",
+          "becoming a technology demo",
+          "tech demo"
+        ],
+        [
+          "cannot play without assistance",
+          "can't play without assistance",
+          "needs assistance"
+        ],
+        [
+          "cannot have fun without assistance",
+          "can't have fun without assistance"
+        ]
+      ]
+    },
+    {
+      "prompt": "List 4 trade-offs in game design (use the format 'x vs y'): ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "balance vs enjoyment"
+        ],
+        [
+          "realism vs understanding"
+        ],
+        [
+          "realism vs fun"
+        ],
+        [
+          "structure vs freedom"
+        ],
+        [
+          "mood vs playability"
+        ],
+        [
+          "completeness vs manageability"
+        ],
+        [
+          "innovation vs familiarity"
+        ],
+        [
+          "scope vs focus"
+        ],
+        [
+          "violence vs isolation"
+        ],
+        [
+          "breadth vs depth",
+          "breadth vs depth and pace",
+          "breadth vs depth vs pace"
+        ]
+      ]
+    },
+    {
+      "prompt": "What are the 3 phases of the game development lifecycle? ___ ___ ___",
+      "answers": [
+        [
+          "pre-production",
+          "preproduction"
+        ],
+        [
+          "production"
+        ],
+        [
+          "post-production",
+          "postproduction"
+        ]
+      ]
+    },
+    {
+      "prompt": "Name 5 major milestones of the game development cycle: ___ ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "early concept"
+        ],
+        [
+          "prototype"
+        ],
+        [
+          "vertical slice"
+        ],
+        [
+          "greenlight",
+          "pitch"
+        ],
+        [
+          "first playable"
+        ],
+        [
+          "alpha"
+        ],
+        [
+          "beta"
+        ],
+        [
+          "gold",
+          "gold master"
+        ],
+        [
+          "code lock",
+          "code freeze"
+        ],
+        [
+          "content lock"
+        ],
+        [
+          "certification",
+          "cert"
+        ]
+      ]
+    },
+    {
+      "prompt": "Name 5 major disciplines in game development: ___ ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "design"
+        ],
+        [
+          "art"
+        ],
+        [
+          "engineering",
+          "programming"
+        ],
+        [
+          "audio"
+        ],
+        [
+          "qa",
+          "quality assurance"
+        ],
+        [
+          "production"
+        ],
+        [
+          "ui",
+          "user interface"
+        ]
+      ]
+    },
+    {
+      "prompt": "Name the 4 managers/supervisors of Functional Management in large companies: ___ ___ ___ ___",
+      "answers": [
+        [
+          "executive producer"
+        ],
+        [
+          "creative director"
+        ],
+        [
+          "technical director"
+        ],
+        [
+          "art director"
+        ]
+      ]
+    },
+    {
+      "prompt": "List 5 documents created during pre-production: ___ ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "gdd",
+          "game design document"
+        ],
+        [
+          "tdd",
+          "technical design document"
+        ],
+        [
+          "art bible",
+          "style guide"
+        ],
+        [
+          "production path"
+        ],
+        [
+          "project plan"
+        ]
+      ]
+    },
+    {
+      "prompt": "List 4 game engine components ___ ___ ___ ___",
+      "answer_groups": [
+        [
+          "graphics"
+        ],
+        [
+          "rendering"
+        ],
+        [
+          "physics"
+        ],
+        [
+          "audio"
+        ],
+        [
+          "scripting",
+          "scripting language"
+        ],
+        [
+          "animation"
+        ],
+        [
+          "networking"
+        ],
+        [
+          "input"
+        ],
+        [
+          "ai"
+        ],
+        [
+          "ui"
+        ],
+        [
+          "scene graph"
+        ],
+        [
+          "core loop"
+        ]
+      ]
+    },
+    {
+      "prompt": "The Core Game Loop is ___, ___, and ___.",
+      "answers": [
+        [
+          "input",
+          "process input"
+        ],
+        [
+          "update",
+          "update game"
+        ],
+        [
+          "render",
+          "render output"
+        ]
+      ]
+    },
+    {
+      "prompt": "List 3 reasons we use source control: ___ ___ ___",
+      "answer_groups": [
+        [
+          "track changes",
+          "track changes over time"
+        ],
+        [
+          "revert",
+          "revert changes",
+          "roll back"
+        ],
+        [
+          "backup",
+          "back up",
+          "back up work"
+        ],
+        [
+          "collaborate",
+          "collaboration",
+          "teamwork"
+        ],
+        [
+          "branching",
+          "branches"
+        ],
+        [
+          "merge",
+          "merging"
+        ]
+      ]
+    }
+  ]
+}

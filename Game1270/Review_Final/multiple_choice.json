@@ -1,0 +1,308 @@
+{
+  "type": "multiple_choice",
+  "title": "Multiple Choice (1 point each, 30 total)",
+  "instructions": "Select the best answer for each question.",
+  "points_per_question": 1,
+  "prompts": [
+    {
+      "question": "Which of the following best describes the earliest board games ever found, like Senet and the Royal Game of Ur?",
+      "answers": [
+        "They were mostly racing games",
+        "They were only played by one person",
+        "They were invented in Europe",
+        "They had no rules"
+      ],
+      "correct_answer": "They were mostly racing games"
+    },
+    {
+      "question": "Which of the following was a cause of the video game crash of 1983?",
+      "answers": [
+        "The release of the NES",
+        "A glut of low-quality games and too many consoles",
+        "The invention of the cartridge",
+        "The creation of the ESRB"
+      ],
+      "correct_answer": "A glut of low-quality games and too many consoles"
+    },
+    {
+      "question": "Which companies fought the first US console war?",
+      "answers": [
+        "Atari and Magnavox",
+        "Sony and Microsoft",
+        "Nintendo and Sega",
+        "Sega and Sony"
+      ],
+      "correct_answer": "Nintendo and Sega"
+    },
+    {
+      "question": "Which element of Chris Crawford's definition of games are players most willing to give up?",
+      "answers": [
+        "Representation",
+        "Interaction",
+        "Conflict",
+        "Safety"
+      ],
+      "correct_answer": "Safety"
+    },
+    {
+      "question": "In Bartle's taxonomy, which player type enjoys interacting with the world?",
+      "answers": [
+        "Killers",
+        "Achievers",
+        "Explorers",
+        "Socializers"
+      ],
+      "correct_answer": "Explorers"
+    },
+    {
+      "question": "A player who wants fast-paced team arenas that are easy to jump into, like Call of Duty, best matches which Quantic Foundry gamer type?",
+      "answers": [
+        "Architect",
+        "Skirmisher",
+        "Gardener",
+        "Bard"
+      ],
+      "correct_answer": "Skirmisher"
+    },
+    {
+      "question": "A player who loves slow, solo planning and building an empire in Civilization best matches which Quantic Foundry gamer type?",
+      "answers": [
+        "Architect",
+        "Slayer",
+        "Ninja",
+        "Gladiator"
+      ],
+      "correct_answer": "Architect"
+    },
+    {
+      "question": "In the MDA framework, \"ammo is scarce, so the player has to conserve shots\" is an example of:",
+      "answers": [
+        "Mechanics",
+        "Dynamics",
+        "Aesthetics",
+        "Affordances"
+      ],
+      "correct_answer": "Dynamics"
+    },
+    {
+      "question": "Which of the following is an example of a negative feedback loop?",
+      "answers": [
+        "Scoring a kill makes you temporarily invulnerable",
+        "The team that scores gets the ball again",
+        "Players in last place get better items in a racing game",
+        "Gaining levels makes enemies easier to defeat"
+      ],
+      "correct_answer": "Players in last place get better items in a racing game"
+    },
+    {
+      "question": "Which game is the best example of emergent gameplay?",
+      "answers": [
+        "A linear rail shooter with one path",
+        "GTA III, where players invent their own solutions with the game's systems",
+        "A visual novel with a fixed story",
+        "A quiz game with one correct answer per question"
+      ],
+      "correct_answer": "GTA III, where players invent their own solutions with the game's systems"
+    },
+    {
+      "question": "Destiny's \"Loot Cave,\" where players shot endlessly respawning enemies from one spot, is an example of which indicator of poor game design?",
+      "answers": [
+        "Degenerate strategy",
+        "Vulnerability-invincibility cycle",
+        "Players reconfigure the camera",
+        "Becoming a technology demo"
+      ],
+      "correct_answer": "Degenerate strategy"
+    },
+    {
+      "question": "Which of the following is NOT an indicator of poor game design?",
+      "answers": [
+        "Save scumming",
+        "Players frequently reconfigure controls",
+        "Defying established genre tropes",
+        "New players can't play without assistance"
+      ],
+      "correct_answer": "Defying established genre tropes"
+    },
+    {
+      "question": "According to the breadth vs depth vs pace trade-off, a game can have at most how many of the three at once?",
+      "answers": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correct_answer": "Two"
+    },
+    {
+      "question": "What is the most important design principle for strategy games?",
+      "answers": [
+        "Photorealistic graphics",
+        "Balance",
+        "Licensed teams",
+        "Fast reflexes"
+      ],
+      "correct_answer": "Balance"
+    },
+    {
+      "question": "Which sub-genre requires backtracking with newly gained abilities to reach new parts of earlier areas?",
+      "answers": [
+        "Roguelike",
+        "Metroidvania",
+        "Walking sim",
+        "MOBA"
+      ],
+      "correct_answer": "Metroidvania"
+    },
+    {
+      "question": "Which of the following is a game we discussed as defying genre when it came out?",
+      "answers": [
+        "Madden NFL",
+        "Inscryption",
+        "Call of Duty",
+        "Dragon Quest XI"
+      ],
+      "correct_answer": "Inscryption"
+    },
+    {
+      "question": "Which phase of development focuses on creating the specification documents and prototypes?",
+      "answers": [
+        "Pre-production",
+        "Production",
+        "Post-production",
+        "Certification"
+      ],
+      "correct_answer": "Pre-production"
+    },
+    {
+      "question": "At which milestone is the game typically playable from beginning to end, though assets may still be placeholder?",
+      "answers": [
+        "Vertical Slice",
+        "Alpha",
+        "Gold Master",
+        "Roll-off"
+      ],
+      "correct_answer": "Alpha"
+    },
+    {
+      "question": "Which of these steps in the game development cycle are in the correct chronological order?",
+      "answers": [
+        "Alpha, Prototype, Beta, Gold Master",
+        "Prototype, Vertical Slice, Alpha, Beta",
+        "Beta, Alpha, Content Lock, Cert",
+        "Gold Master, Code Lock, Beta, Alpha"
+      ],
+      "correct_answer": "Prototype, Vertical Slice, Alpha, Beta"
+    },
+    {
+      "question": "Working well over 40 hours a week near a deadline, often unpaid for salaried employees, is called:",
+      "answers": [
+        "Feature creep",
+        "Crunch",
+        "Burn rate",
+        "Roll-off"
+      ],
+      "correct_answer": "Crunch"
+    },
+    {
+      "question": "Which of the following is the role of Functional Management?",
+      "answers": [
+        "Define the vision of the company",
+        "Turn the vision into reality",
+        "Day-to-day specifics of getting the job done",
+        "Invest in the company"
+      ],
+      "correct_answer": "Turn the vision into reality"
+    },
+    {
+      "question": "Which role is responsible for working out schedules and budgets so the game ships on time?",
+      "answers": [
+        "Producer",
+        "Technical Artist",
+        "Level Designer",
+        "QA Tester"
+      ],
+      "correct_answer": "Producer"
+    },
+    {
+      "question": "Which type of designer is responsible for character dialogue, in-world written material, and the wording of quests?",
+      "answers": [
+        "System Designer",
+        "Level Designer",
+        "Narrative Designer",
+        "AI Designer"
+      ],
+      "correct_answer": "Narrative Designer"
+    },
+    {
+      "question": "Which discipline finds and reports bugs and creates test plans?",
+      "answers": [
+        "Production",
+        "Quality Assurance (QA)",
+        "Audio",
+        "UI"
+      ],
+      "correct_answer": "Quality Assurance (QA)"
+    },
+    {
+      "question": "Which of the following is the publisher's responsibility rather than the developer's?",
+      "answers": [
+        "Writing the game code",
+        "Creating the character models",
+        "Manufacturing, marketing, and distributing the game",
+        "Building the game engine"
+      ],
+      "correct_answer": "Manufacturing, marketing, and distributing the game"
+    },
+    {
+      "question": "Which of the following is NOT a reason to use source control?",
+      "answers": [
+        "Track changes over time",
+        "Revert to a previous version",
+        "Collaborate with teammates",
+        "Make the game run faster"
+      ],
+      "correct_answer": "Make the game run faster"
+    },
+    {
+      "question": "In git, what does a pull do?",
+      "answers": [
+        "Uploads your commits to the server",
+        "Downloads changes from the remote repository and merges them into your local branch",
+        "Deletes your local repository",
+        "Creates a new branch"
+      ],
+      "correct_answer": "Downloads changes from the remote repository and merges them into your local branch"
+    },
+    {
+      "question": "Which is the most commonly used game engine in AA and AAA game development?",
+      "answers": [
+        "Unity",
+        "Unreal Engine",
+        "GameMaker",
+        "Twine"
+      ],
+      "correct_answer": "Unreal Engine"
+    },
+    {
+      "question": "Which of the following is a game system rather than a game engine component?",
+      "answers": [
+        "Rendering",
+        "Physics",
+        "A combat system",
+        "Audio"
+      ],
+      "correct_answer": "A combat system"
+    },
+    {
+      "question": "Who is entitled to royalties from a game?",
+      "answers": [
+        "The retailer",
+        "The owner of the intellectual property",
+        "Every developer on the team",
+        "The console manufacturer"
+      ],
+      "correct_answer": "The owner of the intellectual property"
+    }
+  ]
+}
